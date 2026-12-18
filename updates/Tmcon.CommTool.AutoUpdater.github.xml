@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-  <version>1.08.6.4</version>
-  <url>https://github.com/chenrenzan/TMCON-AiFUZZY-HS10-Releases/releases/download/v1.08.6.4/TMCON-AiFUZZY-HS10-V1.08.6.4-Setup.exe</url>
-  <changelog>https://raw.githubusercontent.com/chenrenzan/TMCON-AiFUZZY-HS10-Releases/master/updates/release-notes-1.08.6.4.txt</changelog>
+  <version>1.08.6.6</version>
+  <url>https://github.com/chenrenzan/TMCON-AiFUZZY-HS10-Releases/releases/download/v1.08.6.6/TMCON-AiFUZZY-HS10-V1.08.6.6-Setup.exe</url>
+  <changelog>https://raw.githubusercontent.com/chenrenzan/TMCON-AiFUZZY-HS10-Releases/master/updates/release-notes-1.08.6.6.txt</changelog>
   <mandatory>false</mandatory>
-  <checksum algorithm="SHA256">EC294A6012037EB9DE5DFC062815EF53324262585C812FFC3269E9385E711C93</checksum>
+  <checksum algorithm="SHA256">98B2C05E49AC33E8D675D33442E38010DC2BC355F8EA71B4ECE97BC9F29B1685</checksum>
 </item>
